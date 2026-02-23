@@ -1,0 +1,120 @@
+/* Portfolio Section */
+.portfolio-section{
+    padding: 10px;
+    color: black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: calc(100vh - 200px);
+}
+
+/* Title */
+.portfolio-title{
+    font-size: 2.0rem;
+    margin-bottom: 2.0rem;
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+.portfolio-title::after{
+    content: '';
+    position: absolute;
+    background-color: black ;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 4px;
+}
+
+/* Project Cards */
+.portfolio-cards{
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.0rem;
+    padding: 0 15px 0 0;
+    box-sizing: border-box;
+}
+.project-each{
+    display: flex;
+    flex-direction: column;
+    width: 480px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0 2px 10px gray;
+}
+
+/* Project Images */
+.project-image{
+    display: flex;
+    width: 100%;
+    height: 190px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    background: #1f1e1e;
+}
+.project-image-placeholder{
+    color: white;
+    font-size: 1.0rem;
+}
+
+/* Project Card Content */
+.project-content{
+    padding: 1.2rem;
+}
+.project-title{
+    font-size: 1.3rem;
+}
+.project-description{
+    line-height: 1.3rem;
+}
+.project-technologies{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+.tech-each{
+    background-color: rgb(215, 215, 215);
+    padding: 0.4rem 0.6rem;
+    color: black;
+    border-radius: 200px;
+    font-weight: 200;
+    font-size: 0.9rem;
+}
+
+/* Project Buttons */
+.project-button{
+    display: flex;
+    gap: 0.8rem;
+}
+.button-demo{
+    cursor: pointer;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    color: white;
+    font-weight: 300;
+    background-color: rgb(7, 119, 194);
+}
+.button-code{
+    cursor: pointer;
+    border: none;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    font-weight: 300;
+    background-color: gray;
+}
+.button-demo:hover{
+    transform: translateY(-1px);
+}
+.button-code:hover{
+    transform: translateY(-1px);
+}
